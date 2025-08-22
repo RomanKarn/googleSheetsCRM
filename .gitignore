@@ -1,0 +1,7 @@
+docker-compose.yml
+app/Dockerfile
+app/vendor
+.env
+app/apache
+app/composer.lock
+app/key/keyGoogle.json

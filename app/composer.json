@@ -1,0 +1,20 @@
+{
+  "require": {
+    "google/apiclient": "2.15",
+    "php" : "^8.2",
+    "bitrix24/b24phpsdk": "1.5.*"
+  },
+  "autoload": {
+    "psr-4": {
+      "MyCom\\GoogleDocs\\": "lib/",
+      "MyCom\\GoogleDocs\\Tools\\": "lib/tools/"
+    }
+  },
+  "config": {
+    "platform": {
+      "php": "8.2.0"
+    },
+    "optimize-autoloader": true,
+    "sort-packages": true
+  }
+}

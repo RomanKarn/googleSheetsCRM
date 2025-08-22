@@ -1,0 +1,67 @@
+{
+  "url": "https:\/\/b24-ytdztq.bitrix24.ru\/rest\/1\/09nr6r8b4y4ripxj\/profile.json",
+  "info": {
+    "url": "https:\/\/b24-ytdztq.bitrix24.ru\/rest\/1\/09nr6r8b4y4ripxj\/profile.json",
+    "content_type": "application\/json; charset=utf-8",
+    "http_code": 200,
+    "header_size": 1029,
+    "request_size": 132,
+    "filetime": -1,
+    "ssl_verify_result": 0,
+    "redirect_count": 0,
+    "total_time": 0.462078,
+    "namelookup_time": 0.002256,
+    "connect_time": 0.003434,
+    "pretransfer_time": 0.292303,
+    "size_upload": 0,
+    "size_download": 362,
+    "speed_download": 783,
+    "speed_upload": 0,
+    "download_content_length": -1,
+    "upload_content_length": 0,
+    "starttransfer_time": 0.461999,
+    "redirect_time": 0,
+    "redirect_url": "",
+    "primary_ip": "217.16.18.181",
+    "certinfo": [],
+    "primary_port": 443,
+    "local_ip": "172.19.0.3",
+    "local_port": 43902,
+    "http_version": 3,
+    "protocol": 2,
+    "ssl_verifyresult": 0,
+    "scheme": "https",
+    "appconnect_time_us": 292212,
+    "connect_time_us": 3434,
+    "namelookup_time_us": 2256,
+    "pretransfer_time_us": 292303,
+    "redirect_time_us": 0,
+    "starttransfer_time_us": 461999,
+    "total_time_us": 462078,
+    "effective_method": "GET"
+  },
+  "params": {
+    "method": "profile",
+    "params": []
+  },
+  "result": {
+    "result": {
+      "ID": "1",
+      "ADMIN": true,
+      "NAME": "",
+      "LAST_NAME": "",
+      "PERSONAL_GENDER": "",
+      "TIME_ZONE": "Asia\/Tomsk"
+    },
+    "time": {
+      "start": 1755832609.218821,
+      "finish": 1755832609.254075,
+      "duration": 0.03525400161743164,
+      "processing": 0.003231048583984375,
+      "date_start": "2025-08-22T06:16:49+03:00",
+      "date_finish": "2025-08-22T06:16:49+03:00",
+      "operating_reset_at": 1755833209,
+      "operating": 0
+    }
+  }
+}
